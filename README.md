@@ -1,4 +1,6 @@
 # Game Sprite Character Consistency Brief Skill for Muse AI
+![Animated demo](demo.gif)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A game sprite character consistency brief skill for Muse AI that keeps an original 2D game character consistent across sprite states, directions, and sizes.
 
